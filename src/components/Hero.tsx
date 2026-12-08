@@ -13,19 +13,19 @@ const slides = [
       "Delivering powerful legal solutions with integrity, precision, and an unwavering commitment to our clients' success.",
   },
   {
-    image: "/slide2.png",
+    image: "/slide-columns.jpg",
     title: "Your Partner in Justice",
     subtitle:
       "Over two decades of experience providing expert counsel across commercial law, litigation, and arbitration.",
   },
   {
-    image: "/slide3.png",
+    image: "/slide-justice.jpg",
     title: "Committed to Your Success",
     subtitle:
       "A fully equipped law firm with its own law library and requisite information technology for complex legal matters.",
   },
   {
-    image: "/slide4.png",
+    image: "/slide-library.jpg",
     title: "Expert Legal Counsel",
     subtitle:
       "From start-ups to large corporations, we develop innovative business solutions and strategies for every client.",
